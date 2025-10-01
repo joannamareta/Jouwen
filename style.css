@@ -1,0 +1,51 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #e9e0dc;
+    color: #333;
+    padding: 0;
+    margin: 0;
+}
+
+.profile {
+    margin-top: 100px;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px solid #000000; 
+    object-fit: cover;
+}
+
+h1 {
+    color: #eea690; /* warna peach aesthetic */
+    margin-top: 15px;
+}
+
+p {
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+.social-links {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    
+}
+
+.logo-sosmed{
+    width: 50px;
+    height: 50px;
+    border-radius: 25px;
+}
+
+
+
+.social-links a:hover {
+    color: #eea690;
+}
